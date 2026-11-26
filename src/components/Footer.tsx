@@ -1,8 +1,8 @@
 import Link from "next/link";
 import type { Route } from "next";
 import { doctor, diseases, services, symptoms } from "@/data";
-import { MapPin, Clock, ShieldCheck, ArrowRight } from "lucide-react";
-import { FaFacebook, FaInstagram, FaTiktok } from "react-icons/fa6";
+import { MapPin, Clock, ShieldCheck, ArrowRight, Siren } from "lucide-react";
+import { FaFacebook, FaInstagram, FaTiktok, FaWhatsapp } from "react-icons/fa6";
 import Logo from "./Logo";
 
 const MAX_LINKS = 6;
@@ -56,12 +56,12 @@ export default function Footer() {
 
           <div>
             <h5 className="font-heading mb-6 text-2xl font-black tracking-tighter text-white">Nuestra Ubicación</h5>
-            <div className="h-[300px] overflow-hidden rounded-[2rem] border border-white/10">
+            <div className="h-[300px] overflow-hidden rounded-[2rem] border border-white/10 bg-white">
               <iframe
                 src={`https://www.google.com/maps?q=${encodeURIComponent(doctor.address)}&output=embed`}
                 width="100%"
                 height="100%"
-                style={{ border: 0, filter: "grayscale(1) invert(0.9)" }}
+                style={{ border: 0 }}
                 referrerPolicy="no-referrer-when-downgrade"
                 title="Ubicación del consultorio"
               />
@@ -79,9 +79,26 @@ export default function Footer() {
                 <Clock size={20} className="mt-0.5 shrink-0 text-accent" />
                 <span className="text-sm leading-relaxed text-muted-foreground">{doctor.schedule}</span>
               </li>
+              <li className="flex gap-4">
+                <Siren size={20} className="mt-0.5 shrink-0 text-red-400" />
+                <div>
+                  <span className="block text-xs font-bold uppercase tracking-wider text-red-400">Urgencias 24 hrs</span>
+                  <a
+                    href={`https://wa.me/${doctor.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent("Hola Dr. Erwin, tengo una urgencia urológica.")}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-0.5 flex items-center gap-1.5 text-sm font-semibold text-white transition-colors hover:text-accent"
+                  >
+                    <FaWhatsapp size={15} className="text-[#25D366]" />
+                    <span>+52 961 189 7751</span>
+                  </a>
+                </div>
+              </li>
             </ul>
             <a
               href={`https://wa.me/${doctor.whatsapp.replace(/\D/g, "")}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-accent w-full justify-between py-4 px-6"
             >
               <span className="text-[10px] font-black uppercase tracking-[0.3em]">Solicitar Cita</span>
