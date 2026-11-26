@@ -10,7 +10,7 @@ export default function CallToActionSection() {
   const whatsappLink = `https://wa.me/${doctor.whatsapp.replace(/\D/g, "")}`;
 
   return (
-    <section className="relative overflow-hidden border-t border-white/5 bg-[#1b1f2b] py-20 md:py-32">
+    <section className="relative overflow-hidden border-t border-white/5 bg-[#262e42] py-20 md:py-32">
       <UrologyPatterns />
       <div className="pointer-events-none absolute inset-0 z-0 opacity-20">
         <div className="absolute top-0 right-0 h-full w-1/2 bg-accent/10 blur-[150px]" />

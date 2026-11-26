@@ -17,6 +17,7 @@
   --accent-foreground: oklch(0.15 0.02 195);
   --background: oklch(0.38 0.03 265); /* el sitio entero vive sobre el azul-pizarra */
   --surface: oklch(0.32 0.028 265); /* tarjetas: un tono más oscuro que el fondo */
+  --surface-dark: #262e42; /* azul oscuro para secciones de contraste (Stats, Reviews, CTA, Footer), más claro que el anterior #1b1f2b */
   --foreground: oklch(0.98 0.004 270);
   --muted: oklch(0.42 0.028 265);
   --muted-foreground: oklch(0.78 0.015 270);
@@ -35,6 +36,7 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-background: var(--background);
   --color-surface: var(--surface);
+  --color-surface-dark: var(--surface-dark);
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);

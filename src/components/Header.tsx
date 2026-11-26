@@ -31,7 +31,7 @@ export default function Header() {
   const whatsappLink = `https://wa.me/${doctor.whatsapp.replace(/\D/g, "")}`;
 
   return (
-    <header className={`sticky top-0 z-[60] w-full transition-colors duration-300 ${isOpen ? "bg-[#1b1f2b]" : "bg-white"}`}>
+    <header className={`sticky top-0 z-[60] w-full transition-colors duration-300 ${isOpen ? "bg-[#262e42]" : "bg-white"}`}>
       <div className={`hidden border-b md:block ${isOpen ? "border-white/5" : "border-slate-100"}`}>
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-2 text-[10px] font-black uppercase tracking-[0.25em] text-slate-500">
           <span>{formatCredentials(doctor)}</span>
@@ -104,7 +104,7 @@ export default function Header() {
               animate={{ y: 0 }}
               exit={{ y: "-100%" }}
               transition={{ type: "spring", damping: 28, stiffness: 280 }}
-              className="fixed inset-x-0 top-[64px] z-[56] flex max-h-[calc(100vh-64px)] flex-col overflow-y-auto bg-[#1b1f2b] p-8 shadow-2xl md:hidden"
+              className="fixed inset-x-0 top-[64px] z-[56] flex max-h-[calc(100vh-64px)] flex-col overflow-y-auto bg-[#262e42] p-8 shadow-2xl md:hidden"
             >
               <nav className="flex flex-col gap-8">
                 {navItems.map((item, i) => (

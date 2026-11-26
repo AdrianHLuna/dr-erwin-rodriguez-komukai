@@ -70,9 +70,29 @@ export const doctor: DoctorProfile = {
       logo: "/institution-logos/cmu.png",
     },
     {
+      name: "Sociedad Mexicana de Urología",
+      institution: "SMU",
+      logo: "/institution-logos/smu.png",
+    },
+    {
       name: "American Urological Association",
       institution: "AUA",
       logo: "/institution-logos/aua.png",
+    },
+    {
+      name: "Asociación Europea de Urología",
+      institution: "EAU",
+      logo: "/institution-logos/eau.png",
+    },
+    {
+      name: "Sociedad Internacional de Urología",
+      institution: "SIU",
+      logo: "/institution-logos/siu.png",
+    },
+    {
+      name: "Confederación Americana de Urología",
+      institution: "CAU",
+      logo: "/institution-logos/cau.png",
     },
     {
       name: "Hospital Juárez de México",

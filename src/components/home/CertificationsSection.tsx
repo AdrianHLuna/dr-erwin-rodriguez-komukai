@@ -29,24 +29,24 @@ export default function CertificationsSection() {
           </div>
 
           <div className="w-full flex-[1.4]">
-            <div className="grid grid-cols-2 gap-6 lg:grid-cols-2">
+            <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 lg:grid-cols-4">
               {doctor.certifications.map((cert, i) => (
                 <motion.div
                   key={cert.name}
                   initial={{ opacity: 0, scale: 0.92 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
-                  transition={{ delay: i * 0.06 }}
-                  className="uro-card group flex h-44 flex-col items-center justify-center p-6 text-center shadow-xl md:h-56"
+                  transition={{ delay: i * 0.05 }}
+                  className="uro-card group flex h-40 flex-col items-center justify-center p-3 text-center shadow-xl md:h-48 md:p-4"
                 >
-                  <div className="mb-4 flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white p-3 shadow-xl transition-transform duration-500 group-hover:scale-105 md:h-24 md:w-24">
+                  <div className="mb-3 flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white p-2.5 shadow-xl transition-transform duration-500 group-hover:scale-105 md:h-20 md:w-20 md:p-3">
                     {cert.logo ? (
                       <Image src={cert.logo} alt={cert.institution} width={64} height={64} className="h-full w-full object-contain" />
                     ) : (
                       <ShieldCheck className="text-accent" size={28} />
                     )}
                   </div>
-                  <p className="text-[9px] font-black uppercase leading-relaxed tracking-[0.2em] text-muted-foreground transition-colors group-hover:text-accent md:text-[10px]">
+                  <p className="text-[9px] font-black uppercase leading-tight tracking-[0.12em] text-muted-foreground transition-colors group-hover:text-accent md:text-[10px]">
                     {cert.name}
                   </p>
                 </motion.div>

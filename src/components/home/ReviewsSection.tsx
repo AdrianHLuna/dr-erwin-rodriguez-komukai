@@ -18,7 +18,7 @@ import { UrologyPatterns } from "@/components/ui/UrologyPatterns";
  */
 export default function ReviewsSection() {
   return (
-    <section className="relative overflow-hidden border-b border-white/5 bg-[#1b1f2b] py-16 md:py-24">
+    <section className="relative overflow-hidden border-b border-white/5 bg-[#262e42] py-16 md:py-24">
       <UrologyPatterns />
       <div className="relative z-10 mx-auto max-w-6xl px-6">
         <div className="mb-14 flex flex-col items-center space-y-6 text-center">

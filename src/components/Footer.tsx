@@ -30,7 +30,7 @@ export default function Footer() {
   });
 
   return (
-    <footer className="bg-[#1b1f2b] pb-20 pt-24 md:pb-24">
+    <footer className="bg-[#262e42] pb-20 pt-24 md:pb-24">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-[1fr_1.4fr_1fr]">
           <div className="space-y-8">

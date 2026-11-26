@@ -15,12 +15,12 @@ import { doctor } from "@/data";
 export default function StatsStrip() {
   const items = [
     { icon: Star, value: doctor.stats?.[0]?.value ?? "—", label: doctor.stats?.[0]?.label ?? "", accent: true },
-    { icon: ShieldCheck, value: "4", label: "Certificaciones médicas vigentes", accent: false },
+    { icon: ShieldCheck, value: String(doctor.certifications?.length ?? 8), label: "Certificaciones médicas vigentes", accent: false },
     { icon: Activity, value: doctor.stats?.[1]?.value ?? "—", label: doctor.stats?.[1]?.label ?? "", accent: false },
   ];
 
   return (
-    <section className="relative overflow-hidden border-y border-white/5 bg-[#1b1f2b]">
+    <section className="relative overflow-hidden border-y border-white/5 bg-[#262e42]">
       <div className="absolute top-0 left-1/4 h-1 w-1/2 bg-accent/50 blur-[6px]" />
       <div className="mx-auto max-w-6xl px-6 py-10 md:py-14">
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
