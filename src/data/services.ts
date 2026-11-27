@@ -98,7 +98,7 @@ export const services: MedicalService[] = [
     id: "s-litotripsia",
     slug: "litotripsia-extracorporea",
     name: "Litotripsia",
-    description: "Técnica no invasiva que utiliza ondas de choque para fragmentar cálculos renales.",
+    description: "Técnica de minima invasión para fragmentar con láser cálculos renales.",
     longDescription:
       "La litotripsia extracorpórea por ondas de choque (LEOCH) es un procedimiento no invasivo que utiliza ondas de energía enfocadas desde fuera del cuerpo para fragmentar los cálculos renales en piezas pequeñas, que posteriormente se expulsan de forma natural junto con la orina. Es una excelente opción para cálculos de tamaño pequeño a mediano ubicados en el riñón.",
     type: "ambulatorio",
