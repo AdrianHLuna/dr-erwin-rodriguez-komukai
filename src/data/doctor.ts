@@ -170,8 +170,8 @@ export const doctor: DoctorProfile = {
   sameAs: [
     "https://www.doctoralia.com.mx/erwin-rodriguez-komukai",
     "https://www.facebook.com/UrologoDrKomukai",
-    "https://www.instagram.com/dr_erwin_urologo",
-    "https://www.tiktok.com/@dr.erwin.komukai",
+    "https://www.instagram.com/urologo_komukai/",
+    "https://www.tiktok.com/@urologo_komukai",
     "https://g.page/urologo-en-tuxtla-dr-erwin",
   ],
   ga4Id: undefined,
