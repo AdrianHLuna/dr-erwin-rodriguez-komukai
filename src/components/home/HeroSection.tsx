@@ -97,18 +97,18 @@ export default function HeroSection() {
                 />
 
                 <motion.div
-                  className="animate-hero-float absolute inset-x-6 bottom-6 z-20 space-y-4 rounded-[2rem] border border-white/10 bg-background/50 p-6 shadow-2xl backdrop-blur-2xl md:inset-x-8 md:bottom-10 md:rounded-[3rem] md:p-10"
+                  className="animate-hero-float absolute inset-x-4 bottom-4 z-20 space-y-2.5 rounded-[1.75rem] border border-white/10 bg-background/55 p-4 shadow-2xl backdrop-blur-2xl md:inset-x-5 md:bottom-5 md:rounded-[2.25rem] md:p-5"
                 >
-                  <div className="flex items-center gap-4">
-                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white p-2 shadow-xl md:h-20 md:w-20">
-                      <Image src="/institution-logos/cmu.png" alt="CMU" width={64} height={64} className="h-full w-full object-contain" />
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white p-1.5 shadow-xl md:h-12 md:w-12">
+                      <Image src="/institution-logos/cmu.png" alt="CMU" width={48} height={48} className="h-full w-full object-contain" />
                     </div>
-                    <div>
-                      <h4 className="font-heading text-lg font-black uppercase tracking-tighter text-foreground md:text-2xl">Certificado Elite</h4>
-                      <p className="text-[9px] font-black uppercase tracking-widest text-accent md:text-[10px]">Consejo Mexicano de Urología</p>
+                    <div className="min-w-0">
+                      <h4 className="font-heading text-base font-black uppercase leading-tight tracking-tighter text-foreground md:text-lg">Certificado Elite</h4>
+                      <p className="text-[9px] font-black uppercase tracking-widest text-accent">Consejo Mexicano de Urología</p>
                     </div>
                   </div>
-                  <p className="text-xs italic leading-relaxed text-muted-foreground md:text-sm">
+                  <p className="text-[11px] italic leading-snug text-muted-foreground md:text-xs">
                     &ldquo;Compromiso inquebrantable con la salud del paciente e innovación constante.&rdquo;
                   </p>
                 </motion.div>
